@@ -67,7 +67,7 @@
 			<flow-ref doc:name="Flow-ref to sub-desserts-get" doc:id="89db3793-a025-410b-a333-b64786c4a4b6" name="sub-desserts-get" />
 		</munit:execution>
 		<munit:validation >
-			<munit-tools:verify-call doc:name="Verify call" doc:id="f7717595-9df1-4304-ae56-03c1084c2879" processor="logger" times="0" >
+			<munit-tools:verify-call doc:name="Verify call to End Retrieve Desserts" doc:id="f7717595-9df1-4304-ae56-03c1084c2879" processor="logger" times="0" >
 				<munit-tools:with-attributes >
 					<munit-tools:with-attribute whereValue="End Retrieve Desserts" attributeName="doc:name" />
 					<munit-tools:with-attribute whereValue="a83c07a7-1f2e-4108-9789-67d12a39b142" attributeName="doc:id" />

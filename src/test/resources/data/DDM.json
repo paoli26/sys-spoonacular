@@ -1,0 +1,109 @@
+[
+	{
+            "id_product": 637016,
+            "name": "Caramel Peanut",
+            "title": "Caramel Peanut Fudge Cake",
+            "image": "https://img.spoonacular.com/recipes/637016-312x231.jpg",
+            "servings": 10,
+            "health_score": 21,
+            "likes": 84,
+            "cost": 11.43,
+            "price": 34.29,
+            "diet": [
+                "Vegetarian",
+                "Gluten Free"
+            ],
+            "waiting_time": 45,
+            "chef": "Nina Métayer",
+            "ingredients": [
+                {
+                    "name": "almonds",
+                    "amount": 100,
+                    "unit": "g"
+                },
+                {
+                    "name": "cocoa",
+                    "amount": 25,
+                    "unit": "g"
+                },
+                {
+                    "name": "chocolate of at least cocoa parts",
+                    "amount": 300,
+                    "unit": "g"
+                },
+                {
+                    "name": "cream",
+                    "amount": 500,
+                    "unit": "ml"
+                },
+                {
+                    "name": "eggs",
+                    "amount": 6,
+                    "unit": ""
+                },
+                {
+                    "name": "peanuts",
+                    "amount": 150,
+                    "unit": "g"
+                },
+                {
+                    "name": "rum",
+                    "amount": 1,
+                    "unit": "Tbsp"
+                },
+                {
+                    "name": "sugar",
+                    "amount": 150,
+                    "unit": "g"
+                },
+                {
+                    "name": "water",
+                    "amount": 2,
+                    "unit": "Tbsps"
+                }
+            ],
+            "instructions": [
+                {
+                    "step": 1,
+                    "description": "For the sponge, beat egg yolks with sugar for 3-4 minutes until the mixture doubles in volume and becomes pale yellow."
+                },
+                {
+                    "step": 2,
+                    "description": "Whisk the egg whites until soft peaks form.Fold the egg whites gently into the egg yolks cream.Gently stir in almonds and cocoa.Lightly butter and flour a 20 round cake pan, line with parchment paper."
+                },
+                {
+                    "step": 3,
+                    "description": "Pour in the sponge mixture"
+                },
+                {
+                    "step": 4,
+                    "description": "Bake in preheated oven at 180C for about 20 minutes or until done (the trick with a toothpick).Leave the cake to cool completely in the cake pan, then carefully remove it and split into two layers.For the caramel cream heat sugar and water over medium heat and cook, stirring occasionally, until the sugar dissolves and comes to a boil. Continue cooking, but without stirring, until mixture becomes golden amber in color."
+                },
+                {
+                    "step": 5,
+                    "description": "Remove from flame and set aside.Whip the cream, gradually stir in the caramel syrup."
+                },
+                {
+                    "step": 6,
+                    "description": "Add peanuts, stir and combine."
+                },
+                {
+                    "step": 7,
+                    "description": "Mixture must be smooth (at first it will foam up a little)."
+                },
+                {
+                    "step": 8,
+                    "description": "Transfer the cream to a bowl to cool down to room temperature and thicken.For the ganache bring the cream just to a boil over medium-high heat; pour over chocolate."
+                },
+                {
+                    "step": 9,
+                    "description": "Let stand 10 minutes. Stir very gently for 3-4 minutes until smooth and glossy, incorporating the cream steadily, without overworking.Cool ganache for an hour or until completely chilled, then beat for 2-3 minutes or until it becomes fluffy and lighter in color. Do not overbeat because it will become too thick and not spreadable.To assemble the cake, first sprinkle each cake layer with half of the rum and water syrup."
+                },
+                {
+                    "step": 10,
+                    "description": "Spread the caramel cream over the bottom layer, cover with the top layer (wet side down).Immediately spread ganache over top and sides of cake."
+                }
+            ]
+}
+        
+]        

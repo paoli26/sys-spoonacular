@@ -4,7 +4,7 @@ autodiscoveryId: "000000"
 
 # Listener
 https:
-  port: "8081"
+  port: "8085"
 ################################
 
 system-name:
@@ -16,3 +16,9 @@ schedulers:
     state: "stopped"
     cron: "* * * * *"
     timezone: "Europe/Paris"  
+    
+spoonacular:
+  host: "api.spoonacular.com"  
+  port: "443" 
+  
+      

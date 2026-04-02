@@ -1,0 +1,702 @@
+{
+        "results": [
+          {
+            "id": 637016,
+            "image": "https://img.spoonacular.com/recipes/637016-312x231.jpg",
+            "imageType": "jpg",
+            "title": "Caramel Peanut Fudge Cake",
+            "readyInMinutes": 45,
+            "servings": 10,
+            "sourceUrl": "https://www.foodista.com/recipe/DFQVM7MF/caramel-peanut-cake",
+            "vegetarian": true,
+            "vegan": false,
+            "glutenFree": true,
+            "dairyFree": false,
+            "veryHealthy": false,
+            "cheap": false,
+            "veryPopular": false,
+            "sustainable": false,
+            "lowFodmap": false,
+            "weightWatcherSmartPoints": 18,
+            "gaps": "no",
+            "preparationMinutes": null,
+            "cookingMinutes": null,
+            "aggregateLikes": 84,
+            "healthScore": 21,
+            "creditsText": "Foodista.com – The Cooking Encyclopedia Everyone Can Edit",
+            "license": "CC BY 3.0",
+            "sourceName": "Foodista",
+            "pricePerServing": 124.28,
+            "extendedIngredients": [
+              {
+                "id": 12061,
+                "aisle": "Nuts",
+                "image": "almonds.jpg",
+                "consistency": "SOLID",
+                "name": "almonds",
+                "nameClean": "almonds",
+                "original": "100g almonds, finely ground",
+                "originalName": "almonds, finely ground",
+                "amount": 100,
+                "unit": "g",
+                "meta": [
+                  "finely"
+                ],
+                "measures": {
+                  "us": {
+                    "amount": 3.527,
+                    "unitShort": "oz",
+                    "unitLong": "ounces"
+                  },
+                  "metric": {
+                    "amount": 100,
+                    "unitShort": "g",
+                    "unitLong": "grams"
+                  }
+                }
+              },
+              {
+                "id": 19165,
+                "aisle": "Baking",
+                "image": "cocoa-powder.png",
+                "consistency": "SOLID",
+                "name": "cocoa",
+                "nameClean": "cocoa",
+                "original": "25g cocoa",
+                "originalName": "cocoa",
+                "amount": 25,
+                "unit": "g",
+                "meta": [
+                  
+                ],
+                "measures": {
+                  "us": {
+                    "amount": 0.882,
+                    "unitShort": "oz",
+                    "unitLong": "ounces"
+                  },
+                  "metric": {
+                    "amount": 25,
+                    "unitShort": "g",
+                    "unitLong": "grams"
+                  }
+                }
+              },
+              {
+                "id": 19165,
+                "aisle": "Baking",
+                "image": "cocoa-powder.png",
+                "consistency": "SOLID",
+                "name": "chocolate of at least cocoa parts",
+                "nameClean": "chocolate of at least cocoa parts",
+                "original": "300g chocolate of at least 70% cocoa parts",
+                "originalName": "chocolate of at least 70% cocoa parts",
+                "amount": 300,
+                "unit": "g",
+                "meta": [
+                  "70%"
+                ],
+                "measures": {
+                  "us": {
+                    "amount": 10.582,
+                    "unitShort": "oz",
+                    "unitLong": "ounces"
+                  },
+                  "metric": {
+                    "amount": 300,
+                    "unitShort": "g",
+                    "unitLong": "grams"
+                  }
+                }
+              },
+              {
+                "id": 1053,
+                "aisle": "Milk, Eggs, Other Dairy",
+                "image": "fluid-cream.jpg",
+                "consistency": "LIQUID",
+                "name": "cream",
+                "nameClean": "cream",
+                "original": "500ml cream",
+                "originalName": "cream",
+                "amount": 500,
+                "unit": "ml",
+                "meta": [
+                  
+                ],
+                "measures": {
+                  "us": {
+                    "amount": 2.113,
+                    "unitShort": "cups",
+                    "unitLong": "cups"
+                  },
+                  "metric": {
+                    "amount": 500,
+                    "unitShort": "ml",
+                    "unitLong": "milliliters"
+                  }
+                }
+              },
+              {
+                "id": 1124,
+                "aisle": "Milk, Eggs, Other Dairy",
+                "image": "egg-white.jpg",
+                "consistency": "SOLID",
+                "name": "eggs",
+                "nameClean": "eggs",
+                "original": "6 eggs, egg yolks separated from the egg whites",
+                "originalName": "eggs, egg yolks separated from the egg whites",
+                "amount": 6,
+                "unit": "",
+                "meta": [
+                  "separated"
+                ],
+                "measures": {
+                  "us": {
+                    "amount": 6,
+                    "unitShort": "",
+                    "unitLong": ""
+                  },
+                  "metric": {
+                    "amount": 6,
+                    "unitShort": "",
+                    "unitLong": ""
+                  }
+                }
+              },
+              {
+                "id": 16091,
+                "aisle": "Nuts",
+                "image": "peanuts.png",
+                "consistency": "SOLID",
+                "name": "peanuts",
+                "nameClean": "peanuts",
+                "original": "150g peanuts, coarsely chopped",
+                "originalName": "peanuts, coarsely chopped",
+                "amount": 150,
+                "unit": "g",
+                "meta": [
+                  "coarsely chopped"
+                ],
+                "measures": {
+                  "us": {
+                    "amount": 5.291,
+                    "unitShort": "oz",
+                    "unitLong": "ounces"
+                  },
+                  "metric": {
+                    "amount": 150,
+                    "unitShort": "g",
+                    "unitLong": "grams"
+                  }
+                }
+              },
+              {
+                "id": 11114037,
+                "aisle": "Alcoholic Beverages",
+                "image": "rum-dark.jpg",
+                "consistency": "LIQUID",
+                "name": "rum",
+                "nameClean": "rum",
+                "original": "1 Tbs rum",
+                "originalName": "rum",
+                "amount": 1,
+                "unit": "Tbs",
+                "meta": [
+                  
+                ],
+                "measures": {
+                  "us": {
+                    "amount": 1,
+                    "unitShort": "Tbsp",
+                    "unitLong": "Tbsp"
+                  },
+                  "metric": {
+                    "amount": 1,
+                    "unitShort": "Tbsp",
+                    "unitLong": "Tbsp"
+                  }
+                }
+              },
+              {
+                "id": 19335,
+                "aisle": "Baking",
+                "image": "sugar-in-bowl.png",
+                "consistency": "SOLID",
+                "name": "sugar",
+                "nameClean": "sugar",
+                "original": "150g sugar",
+                "originalName": "sugar",
+                "amount": 150,
+                "unit": "g",
+                "meta": [
+                  
+                ],
+                "measures": {
+                  "us": {
+                    "amount": 5.291,
+                    "unitShort": "oz",
+                    "unitLong": "ounces"
+                  },
+                  "metric": {
+                    "amount": 150,
+                    "unitShort": "g",
+                    "unitLong": "grams"
+                  }
+                }
+              },
+              {
+                "id": 14412,
+                "aisle": "Beverages",
+                "image": "water.png",
+                "consistency": "LIQUID",
+                "name": "water",
+                "nameClean": "water",
+                "original": "2 Tbs water",
+                "originalName": "water",
+                "amount": 2,
+                "unit": "Tbs",
+                "meta": [
+                  
+                ],
+                "measures": {
+                  "us": {
+                    "amount": 2,
+                    "unitShort": "Tbsps",
+                    "unitLong": "Tbsps"
+                  },
+                  "metric": {
+                    "amount": 2,
+                    "unitShort": "Tbsps",
+                    "unitLong": "Tbsps"
+                  }
+                }
+              }
+            ],
+            "summary": "Caramel Peanut Fudge Cake might be just the dessert you are searching for. One portion of this dish contains approximately <b>16g of protein</b>, <b>35g of fat</b>, and a total of <b>459 calories</b>. This recipe serves 10. For <b>$1.24 per serving</b>, this recipe <b>covers 23%</b> of your daily requirements of vitamins and minerals. From preparation to the plate, this recipe takes about <b>45 minutes</b>. 84 people were glad they tried this recipe. If you have almonds, sugar, cream, and a few other ingredients on hand, you can make it. It is brought to you by Foodista. It is a good option if you're following a <b>gluten free and lacto ovo vegetarian</b> diet. Taking all factors into account, this recipe <b>earns a spoonacular score of 74%</b>, which is solid. If you like this recipe, you might also like recipes such as <a href=\"https://spoonacular.com/recipes/slow-cooker-caramel-peanut-butter-hot-fudge-cake-1331813\">Slow Cooker Caramel Peanut Butter Hot Fudge Cake</a>, <a href=\"https://spoonacular.com/recipes/slow-cooker-caramel-peanut-butter-hot-fudge-cake-951248\">Slow Cooker Caramel Peanut Butter Hot Fudge Cake</a>, and <a href=\"https://spoonacular.com/recipes/caramel-peanut-butter-fudge-573829\">Caramel Peanut Butter Fudge</a>.",
+            "cuisines": [
+              
+            ],
+            "dishTypes": [
+              "dessert"
+            ],
+            "diets": [
+              "gluten free",
+              "lacto ovo vegetarian"
+            ],
+            "occasions": [
+              
+            ],
+            "analyzedInstructions": [
+              {
+                "name": "",
+                "steps": [
+                  {
+                    "number": 1,
+                    "step": "For the sponge, beat egg yolks with sugar for 3-4 minutes until the mixture doubles in volume and becomes pale yellow.",
+                    "ingredients": [
+                      {
+                        "id": 1125,
+                        "name": "egg yolk",
+                        "localizedName": "egg yolk",
+                        "image": "egg-yolk.jpg"
+                      },
+                      {
+                        "id": 19335,
+                        "name": "sugar",
+                        "localizedName": "sugar",
+                        "image": "sugar-in-bowl.png"
+                      }
+                    ],
+                    "equipment": [
+                      
+                    ],
+                    "length": {
+                      "number": 4,
+                      "unit": "minutes"
+                    }
+                  },
+                  {
+                    "number": 2,
+                    "step": "Whisk the egg whites until soft peaks form.Fold the egg whites gently into the egg yolks cream.Gently stir in almonds and cocoa.Lightly butter and flour a 20 round cake pan, line with parchment paper.",
+                    "ingredients": [
+                      {
+                        "id": 1124,
+                        "name": "egg whites",
+                        "localizedName": "egg whites",
+                        "image": "egg-white.jpg"
+                      },
+                      {
+                        "id": 1125,
+                        "name": "egg yolk",
+                        "localizedName": "egg yolk",
+                        "image": "egg-yolk.jpg"
+                      },
+                      {
+                        "id": 12061,
+                        "name": "almonds",
+                        "localizedName": "almonds",
+                        "image": "almonds.jpg"
+                      },
+                      {
+                        "id": 1001,
+                        "name": "butter",
+                        "localizedName": "butter",
+                        "image": "butter-sliced.jpg"
+                      },
+                      {
+                        "id": 19165,
+                        "name": "cocoa powder",
+                        "localizedName": "cocoa powder",
+                        "image": "cocoa-powder.png"
+                      },
+                      {
+                        "id": 1053,
+                        "name": "cream",
+                        "localizedName": "cream",
+                        "image": "fluid-cream.jpg"
+                      },
+                      {
+                        "id": 20081,
+                        "name": "all purpose flour",
+                        "localizedName": "all purpose flour",
+                        "image": "flour.png"
+                      }
+                    ],
+                    "equipment": [
+                      {
+                        "id": 404770,
+                        "name": "baking paper",
+                        "localizedName": "baking paper",
+                        "image": "https://spoonacular.com/cdn/equipment_100x100/baking-paper.jpg"
+                      },
+                      {
+                        "id": 404747,
+                        "name": "cake form",
+                        "localizedName": "cake form",
+                        "image": "https://spoonacular.com/cdn/equipment_100x100/cake-pan.png"
+                      },
+                      {
+                        "id": 404661,
+                        "name": "whisk",
+                        "localizedName": "whisk",
+                        "image": "https://spoonacular.com/cdn/equipment_100x100/whisk.png"
+                      }
+                    ]
+                  },
+                  {
+                    "number": 3,
+                    "step": "Pour in the sponge mixture",
+                    "ingredients": [
+                      
+                    ],
+                    "equipment": [
+                      
+                    ]
+                  },
+                  {
+                    "number": 4,
+                    "step": "Bake in preheated oven at 180C for about 20 minutes or until done (the trick with a toothpick).Leave the cake to cool completely in the cake pan, then carefully remove it and split into two layers.For the caramel cream heat sugar and water over medium heat and cook, stirring occasionally, until the sugar dissolves and comes to a boil. Continue cooking, but without stirring, until mixture becomes golden amber in color.",
+                    "ingredients": [
+                      {
+                        "id": 19074,
+                        "name": "caramel",
+                        "localizedName": "caramel",
+                        "image": "https://spoonacular.com/cdn/ingredients_100x100/soft-caramels.jpg"
+                      },
+                      {
+                        "id": 1053,
+                        "name": "cream",
+                        "localizedName": "cream",
+                        "image": "fluid-cream.jpg"
+                      },
+                      {
+                        "id": 19335,
+                        "name": "sugar",
+                        "localizedName": "sugar",
+                        "image": "sugar-in-bowl.png"
+                      },
+                      {
+                        "id": 14412,
+                        "name": "water",
+                        "localizedName": "water",
+                        "image": "water.png"
+                      }
+                    ],
+                    "equipment": [
+                      {
+                        "id": 404644,
+                        "name": "toothpicks",
+                        "localizedName": "toothpicks",
+                        "image": "https://spoonacular.com/cdn/equipment_100x100/toothpicks.jpg"
+                      },
+                      {
+                        "id": 404784,
+                        "name": "oven",
+                        "localizedName": "oven",
+                        "image": "https://spoonacular.com/cdn/equipment_100x100/oven.jpg",
+                        "temperature": {
+                          "number": 180,
+                          "unit": "Celsius"
+                        }
+                      },
+                      {
+                        "id": 404747,
+                        "name": "cake form",
+                        "localizedName": "cake form",
+                        "image": "https://spoonacular.com/cdn/equipment_100x100/cake-pan.png"
+                      }
+                    ],
+                    "length": {
+                      "number": 20,
+                      "unit": "minutes"
+                    }
+                  },
+                  {
+                    "number": 5,
+                    "step": "Remove from flame and set aside.Whip the cream, gradually stir in the caramel syrup.",
+                    "ingredients": [
+                      {
+                        "id": 19364,
+                        "name": "caramel sauce",
+                        "localizedName": "caramel sauce",
+                        "image": "caramel-sauce.jpg"
+                      },
+                      {
+                        "id": 1053,
+                        "name": "cream",
+                        "localizedName": "cream",
+                        "image": "fluid-cream.jpg"
+                      }
+                    ],
+                    "equipment": [
+                      
+                    ]
+                  },
+                  {
+                    "number": 6,
+                    "step": "Add peanuts, stir and combine.",
+                    "ingredients": [
+                      {
+                        "id": 16091,
+                        "name": "peanuts",
+                        "localizedName": "peanuts",
+                        "image": "peanuts.png"
+                      }
+                    ],
+                    "equipment": [
+                      
+                    ]
+                  },
+                  {
+                    "number": 7,
+                    "step": "Mixture must be smooth (at first it will foam up a little).",
+                    "ingredients": [
+                      
+                    ],
+                    "equipment": [
+                      
+                    ]
+                  },
+                  {
+                    "number": 8,
+                    "step": "Transfer the cream to a bowl to cool down to room temperature and thicken.For the ganache bring the cream just to a boil over medium-high heat; pour over chocolate.",
+                    "ingredients": [
+                      {
+                        "id": 19081,
+                        "name": "chocolate",
+                        "localizedName": "chocolate",
+                        "image": "milk-chocolate.jpg"
+                      },
+                      {
+                        "id": 1053,
+                        "name": "cream",
+                        "localizedName": "cream",
+                        "image": "fluid-cream.jpg"
+                      }
+                    ],
+                    "equipment": [
+                      {
+                        "id": 404783,
+                        "name": "bowl",
+                        "localizedName": "bowl",
+                        "image": "https://spoonacular.com/cdn/equipment_100x100/bowl.jpg"
+                      }
+                    ]
+                  },
+                  {
+                    "number": 9,
+                    "step": "Let stand 10 minutes. Stir very gently for 3-4 minutes until smooth and glossy, incorporating the cream steadily, without overworking.Cool ganache for an hour or until completely chilled, then beat for 2-3 minutes or until it becomes fluffy and lighter in color. Do not overbeat because it will become too thick and not spreadable.To assemble the cake, first sprinkle each cake layer with half of the rum and water syrup.",
+                    "ingredients": [
+                      {
+                        "id": 1053,
+                        "name": "cream",
+                        "localizedName": "cream",
+                        "image": "fluid-cream.jpg"
+                      },
+                      {
+                        "id": 0,
+                        "name": "syrup",
+                        "localizedName": "syrup",
+                        "image": ""
+                      },
+                      {
+                        "id": 14412,
+                        "name": "water",
+                        "localizedName": "water",
+                        "image": "water.png"
+                      },
+                      {
+                        "id": 11114037,
+                        "name": "rum",
+                        "localizedName": "rum",
+                        "image": "rum-dark.jpg"
+                      }
+                    ],
+                    "equipment": [
+                      
+                    ],
+                    "length": {
+                      "number": 17,
+                      "unit": "minutes"
+                    }
+                  },
+                  {
+                    "number": 10,
+                    "step": "Spread the caramel cream over the bottom layer, cover with the top layer (wet side down).Immediately spread ganache over top and sides of cake.",
+                    "ingredients": [
+                      {
+                        "id": 19074,
+                        "name": "caramel",
+                        "localizedName": "caramel",
+                        "image": "https://spoonacular.com/cdn/ingredients_100x100/soft-caramels.jpg"
+                      },
+                      {
+                        "id": 0,
+                        "name": "spread",
+                        "localizedName": "spread",
+                        "image": ""
+                      },
+                      {
+                        "id": 1053,
+                        "name": "cream",
+                        "localizedName": "cream",
+                        "image": "fluid-cream.jpg"
+                      }
+                    ],
+                    "equipment": [
+                      
+                    ]
+                  }
+                ]
+              }
+            ],
+            "language": "en",
+            "spoonacularScore": 86.07179260253906,
+            "spoonacularSourceUrl": "https://spoonacular.com/caramel-peanut-fudge-cake-637016",
+            "usedIngredientCount": 0,
+            "missedIngredientCount": 6,
+            "missedIngredients": [
+              {
+                "id": 12061,
+                "amount": 100,
+                "unit": "g",
+                "unitLong": "grams",
+                "unitShort": "g",
+                "aisle": "Nuts",
+                "name": "almonds",
+                "original": "100g almonds, finely ground",
+                "originalName": "almonds, finely ground",
+                "meta": [
+                  "finely"
+                ],
+                "image": "https://img.spoonacular.com/ingredients_100x100/almonds.jpg"
+              },
+              {
+                "id": 19165,
+                "amount": 25,
+                "unit": "g",
+                "unitLong": "grams",
+                "unitShort": "g",
+                "aisle": "Baking",
+                "name": "cocoa",
+                "original": "25g cocoa",
+                "originalName": "cocoa",
+                "meta": [
+                  
+                ],
+                "image": "https://img.spoonacular.com/ingredients_100x100/cocoa-powder.png"
+              },
+              {
+                "id": 1053,
+                "amount": 500,
+                "unit": "ml",
+                "unitLong": "milliliters",
+                "unitShort": "ml",
+                "aisle": "Milk, Eggs, Other Dairy",
+                "name": "cream",
+                "original": "500ml cream",
+                "originalName": "cream",
+                "meta": [
+                  
+                ],
+                "image": "https://img.spoonacular.com/ingredients_100x100/fluid-cream.jpg"
+              },
+              {
+                "id": 1124,
+                "amount": 6,
+                "unit": "",
+                "unitLong": "",
+                "unitShort": "",
+                "aisle": "Milk, Eggs, Other Dairy",
+                "name": "eggs",
+                "original": "6 eggs, egg yolks separated from the egg whites",
+                "originalName": "eggs, egg yolks separated from the egg whites",
+                "meta": [
+                  "separated"
+                ],
+                "image": "https://img.spoonacular.com/ingredients_100x100/egg-white.jpg"
+              },
+              {
+                "id": 16091,
+                "amount": 150,
+                "unit": "g",
+                "unitLong": "grams",
+                "unitShort": "g",
+                "aisle": "Nuts",
+                "name": "peanuts",
+                "original": "150g peanuts, coarsely chopped",
+                "originalName": "peanuts, coarsely chopped",
+                "meta": [
+                  "coarsely chopped"
+                ],
+                "image": "https://img.spoonacular.com/ingredients_100x100/peanuts.png"
+              },
+              {
+                "id": 11114037,
+                "amount": 1,
+                "unit": "Tbs",
+                "unitLong": "Tb",
+                "unitShort": "Tbsp",
+                "aisle": "Alcoholic Beverages",
+                "name": "rum",
+                "original": "1 Tbs rum",
+                "originalName": "rum",
+                "meta": [
+                  
+                ],
+                "image": "https://img.spoonacular.com/ingredients_100x100/rum-dark.jpg"
+              }
+            ],
+            "likes": 0,
+            "usedIngredients": [
+              
+            ],
+            "unusedIngredients": [
+              
+            ]
+          }
+        ],
+        "offset": 0,
+        "number": 1,
+        "totalResults": 73
+}

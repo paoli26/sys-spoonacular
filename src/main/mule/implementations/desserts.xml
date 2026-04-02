@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<mule xmlns:validation="http://www.mulesoft.org/schema/mule/validation" xmlns:ee="http://www.mulesoft.org/schema/mule/ee/core"
+	xmlns:http="http://www.mulesoft.org/schema/mule/http"
+	xmlns="http://www.mulesoft.org/schema/mule/core" xmlns:doc="http://www.mulesoft.org/schema/mule/documentation" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd
+http://www.mulesoft.org/schema/mule/http http://www.mulesoft.org/schema/mule/http/current/mule-http.xsd
+http://www.mulesoft.org/schema/mule/ee/core http://www.mulesoft.org/schema/mule/ee/core/current/mule-ee.xsd
+http://www.mulesoft.org/schema/mule/validation http://www.mulesoft.org/schema/mule/validation/current/mule-validation.xsd">
+	<sub-flow name="sub-desserts-get" doc:id="016cc8d6-349c-4e78-a2b6-2c0c6daf4931" >
+		<logger level="INFO" doc:name="Start Get Desserts" doc:id="c85bd6c5-eef7-42c1-b084-f6b69bbdb9b8" message='#[%dw 2.0&#10;output application/json&#10;---&#10;{&#10; step: "Start Get Desserts ",&#10; data: {&#10;  business: {&#10;  	 "name": vars.name,&#10;  	"nb dessert to retrieve": sizeOf(vars.name),&#10;  },&#10;  technical:{&#10;  }&#10; }&#10;}]' category="${app.name}" />
+		<set-variable value="#[[]]" doc:name="[desserts]" doc:id="d8947208-5d74-4498-8323-418943aed42d" variableName="desserts"/>
+		<foreach doc:name="Get Dessert For Each name" doc:id="0ee1051e-53e2-49f9-9596-8c3dc43f418d" collection="#[vars.name]">
+			<set-variable value="#[payload]" doc:name="[query]" doc:id="c90df1bc-d488-4ca4-b170-8bc8ead26945" variableName="query"/>
+			<http:request doc:name="Request to spoonacular" doc:id="75a59d3e-9bee-4f81-b437-6cfd8f89d2fc" config-ref="HTTP_Request_config" path="/recipes/complexSearch">
+			<http:query-params><![CDATA[#[%dw 2.0
+output application/java
+---
+{
+	"apiKey": "e7ab84aaba9749c88d667781d6f3f7f3",
+	"query": payload,
+	"number": 1,
+	"addRecipeInformation": true,
+	"fillIngredients": true,
+	"addRecipeInstructions": true
+}]]]></http:query-params>
+		</http:request>
+			<validation:is-not-empty-collection doc:name="Dessert found on spoonacular?" doc:id="180b556e-ecca-443b-9ff0-a565d9c427c4" values='#[payload.results]' message="Le dessert n'a pas été trouvé sur spoonacular">
+				<error-mapping sourceType="VALIDATION:EMPTY_COLLECTION" targetType="APP:NOT_FOUND" />
+			</validation:is-not-empty-collection>
+			<set-variable value='#[%dw 2.0&#10;output application/java&#10;---&#10;vars.desserts &lt;&lt; {&#10;    "name": vars.query,&#10;    "details": payload&#10;}]' doc:name="[desserts]" doc:id="75d8e980-81a1-4739-ae71-b95d83a92478" variableName="desserts" />
+			<logger level="DEBUG" doc:name="During Retrieve Desserts" doc:id="c5fa5c69-9af8-4033-bc43-03a25e7175fa" message='#[%dw 2.0&#10;output application/json &#10;---&#10;{&#10; step: "During Retrieve Desserts" ,&#10; data: {&#10;  business: {&#10;  	 "name":vars.query,&#10;  	&#10;  },&#10;  technical:{&#10;   results: payload,&#10;  }&#10; }&#10;}]' category="${app.name}" />
+		</foreach>
+		<ee:transform doc:name="Map to DDM" doc:id="992b6edf-dc73-449b-94bc-76c4a730d95e" >
+			<ee:message >
+				<ee:set-payload resource="modules/DessertDataModel.dwl" />
+			</ee:message>
+		</ee:transform>
+		<logger level="DEBUG" doc:name="DEBUG- End Retrieve Desserts" doc:id="98cdc78f-3459-438e-a61f-07ad853f2b30" message='#[%dw 2.0&#10;output application/json indent = false&#10;---&#10;{&#10; step: "End Retrieve Desserts",&#10; data: {&#10;  business: {&#10;  	 "name": vars.name,&#10;  	"nb dessert": sizeOf(vars.desserts),&#10;  },&#10;  technical:{&#10;   results: payload,&#10;  }&#10; }&#10;}]' category="${app.name}" />
+		<logger level="INFO" doc:name="End Retrieve Desserts" doc:id="a83c07a7-1f2e-4108-9789-67d12a39b142" message='#[%dw 2.0&#10;output application/json&#10;---&#10;{&#10; step: "End Retrieve Desserts",&#10; data: {&#10;  business: {&#10;  	 "name": vars.name,&#10;  	"nb dessert": sizeOf(vars.desserts),&#10;  },&#10;  technical:{&#10;//   results: payload,&#10;  }&#10; }&#10;}]' category="${app.name}" />
+	</sub-flow>
+</mule>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<mule xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:munit="http://www.mulesoft.org/schema/mule/munit" xmlns:munit-tools="http://www.mulesoft.org/schema/mule/munit-tools"
+	xmlns="http://www.mulesoft.org/schema/mule/core" xmlns:doc="http://www.mulesoft.org/schema/mule/documentation"
+	xsi:schemaLocation="
+		http://www.mulesoft.org/schema/mule/core http://www.mulesoft.org/schema/mule/core/current/mule.xsd
+		http://www.mulesoft.org/schema/mule/munit http://www.mulesoft.org/schema/mule/munit/current/mule-munit.xsd
+		http://www.mulesoft.org/schema/mule/munit-tools  http://www.mulesoft.org/schema/mule/munit-tools/current/mule-munit-tools.xsd">
+	<munit:config name="new-test-suite.xml" />
+	<munit:test name="unit-test-sub-desserts-get" doc:id="703ca38d-bd5b-4ba8-b932-aa444e351249" description="Test">
+		<munit:behavior >
+			<munit-tools:mock-when doc:name="Mock when call to spoonacular" doc:id="6d15d5fd-ac06-4bbe-a483-178f9015a0b0" processor="http:request">
+				<munit-tools:with-attributes >
+					<munit-tools:with-attribute whereValue="Request to spoonacular" attributeName="doc:name" />
+					<munit-tools:with-attribute whereValue="75a59d3e-9bee-4f81-b437-6cfd8f89d2fc" attributeName="doc:id" />
+				</munit-tools:with-attributes>
+				<munit-tools:then-return >
+					<munit-tools:payload value='#[readUrl("classpath://data/payload.json", "application/json")]' />
+				</munit-tools:then-return>
+			</munit-tools:mock-when>
+			<munit-tools:spy doc:name="Spy" doc:id="3b411674-cb22-45e5-9aa9-27b835009cdc" processor="ee:transform">
+				<munit-tools:with-attributes >
+					<munit-tools:with-attribute whereValue="Map to DDM" attributeName="doc:name" />
+					<munit-tools:with-attribute whereValue="992b6edf-dc73-449b-94bc-76c4a730d95e" attributeName="doc:id" />
+					<munit-tools:with-attribute whereValue="Map to DDM" attributeName="doc:name" />
+					<munit-tools:with-attribute whereValue="992b6edf-dc73-449b-94bc-76c4a730d95e" attributeName="doc:id" />
+					<munit-tools:with-attribute whereValue="Map to DDM" attributeName="doc:name" />
+					<munit-tools:with-attribute whereValue="992b6edf-dc73-449b-94bc-76c4a730d95e" attributeName="doc:id" />
+					<munit-tools:with-attribute whereValue="Map to DDM" attributeName="doc:name" />
+					<munit-tools:with-attribute whereValue="992b6edf-dc73-449b-94bc-76c4a730d95e" attributeName="doc:id" />
+					<munit-tools:with-attribute whereValue="Map to DDM" attributeName="doc:name" />
+					<munit-tools:with-attribute whereValue="992b6edf-dc73-449b-94bc-76c4a730d95e" attributeName="doc:id" />
+				</munit-tools:with-attributes>
+				<munit-tools:after-call >
+					<munit-tools:assert-equals doc:name="Assert equals" doc:id="4a8707de-f8bd-40f4-ad2f-d7b9b6a2d509" actual="#[payload]" expected='#[readUrl("classpath://data/DDM.json", "application/json")]'/>
+				</munit-tools:after-call>
+			</munit-tools:spy>
+		</munit:behavior>
+		<munit:execution >
+			<set-variable value='#[["Caramel Peanut"]]' doc:name="[name]" doc:id="6108573d-5ef9-4883-ba17-cf082d11ecec" variableName="name" />
+			<flow-ref doc:name="Flow-ref to sub-desserts-get" doc:id="b4c63dce-af53-47e5-9fcb-4f117f5960e5" name="sub-desserts-get"/>
+		</munit:execution>
+		<munit:validation >
+			<munit-tools:verify-call doc:name="Verify call" doc:id="3568eab3-e68f-4087-8bb7-772928f83ac1" processor="logger" times="1">
+				<munit-tools:with-attributes >
+					<munit-tools:with-attribute whereValue="End Retrieve Desserts" attributeName="doc:name" />
+					<munit-tools:with-attribute whereValue="a83c07a7-1f2e-4108-9789-67d12a39b142" attributeName="doc:id" />
+				</munit-tools:with-attributes>
+			</munit-tools:verify-call>
+		</munit:validation>
+	</munit:test>
+	<munit:test name="fail-test-sub-desserts-get" doc:id="70e752e1-3fb5-4e7d-b358-9d7b55e29736" description="Test" expectedErrorType="ANY">
+		<munit:behavior >
+			<munit-tools:mock-when doc:name="Mock when call to spoonacular" doc:id="3b3acba8-15a7-4022-83fa-de9805782bc6" processor="http:request" >
+				<munit-tools:with-attributes >
+					<munit-tools:with-attribute whereValue="Request to spoonacular" attributeName="doc:name" />
+					<munit-tools:with-attribute whereValue="75a59d3e-9bee-4f81-b437-6cfd8f89d2fc" attributeName="doc:id" />
+				</munit-tools:with-attributes>
+				<munit-tools:then-return >
+					<munit-tools:payload value='#[readUrl("classpath://data/payloadVide.json", "application/json")]' encoding="UTF-8" />
+				</munit-tools:then-return>
+			</munit-tools:mock-when>
+		</munit:behavior>
+		<munit:execution >
+			<set-variable value='#[["Caramel Peanut"]]' doc:name="[name]" doc:id="4f4aae6c-2499-4894-a80b-7d346dbb6381" variableName="name" />
+			<flow-ref doc:name="Flow-ref to sub-desserts-get" doc:id="89db3793-a025-410b-a333-b64786c4a4b6" name="sub-desserts-get" />
+		</munit:execution>
+		<munit:validation >
+			<munit-tools:verify-call doc:name="Verify call" doc:id="f7717595-9df1-4304-ae56-03c1084c2879" processor="logger" times="0" >
+				<munit-tools:with-attributes >
+					<munit-tools:with-attribute whereValue="End Retrieve Desserts" attributeName="doc:name" />
+					<munit-tools:with-attribute whereValue="a83c07a7-1f2e-4108-9789-67d12a39b142" attributeName="doc:id" />
+				</munit-tools:with-attributes>
+			</munit-tools:verify-call>
+		</munit:validation>
+	</munit:test>
+
+
+</mule>

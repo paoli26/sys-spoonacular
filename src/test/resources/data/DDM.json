@@ -1,6 +1,63 @@
 [
-	{
-            "id_product": 637016,
+        {
+            "id_spoonacular": 1096280,
+            "name": "Strawberry Lime",
+            "title": "Strawberry Lime Basil Sherbet",
+            "image": "https://img.spoonacular.com/recipes/1096280-312x231.jpg",
+            "servings": 6,
+            "health_score": 19,
+            "likes": 1,
+            "cost": 9.83,
+            "price": 29.49,
+            "diet": "Vegetarian, Gluten Free",
+            "waiting_time": 45,
+            "chef": "Yann Couvreur",
+            "ingredients": [
+                {
+                    "name": "sugar",
+                    "amount": 100,
+                    "unit": "g"
+                },
+                {
+                    "name": "water",
+                    "amount": 59.147,
+                    "unit": "ml"
+                },
+                {
+                    "name": "basil",
+                    "amount": 12,
+                    "unit": "g"
+                },
+                {
+                    "name": "strawberries",
+                    "amount": 946.353,
+                    "unit": "g"
+                },
+                {
+                    "name": "milk",
+                    "amount": 732,
+                    "unit": "ml"
+                },
+                {
+                    "name": "lime juice",
+                    "amount": 3,
+                    "unit": "Tbsps"
+                },
+                {
+                    "name": "lime zest",
+                    "amount": 1.5,
+                    "unit": "tsps"
+                }
+            ],
+            "instructions": [
+                {
+                    "step": 1,
+                    "description": "Place sugar, water, and basil in small pot.Gently boil until the sugar has dissolved, about 8 minutes.Take off heat and strain out the basil.Chill.To make the sherbet: Use a blender or immersion blender to puree the strawberries, milk, basil syrup, lime juice, and lime zest together.Churn in ice cream maker according to manufacturer's directions.Note: This doesn't freeze particularly well, so if you do freeze it, you may want to take out the sherbet 20 minutes before you serve."
+                }
+            ]
+        },
+        {
+            "id_spoonacular": 637016,
             "name": "Caramel Peanut",
             "title": "Caramel Peanut Fudge Cake",
             "image": "https://img.spoonacular.com/recipes/637016-312x231.jpg",
@@ -9,10 +66,7 @@
             "likes": 84,
             "cost": 11.43,
             "price": 34.29,
-            "diet": [
-                "Vegetarian",
-                "Gluten Free"
-            ],
+            "diet": "Vegetarian, Gluten Free",
             "waiting_time": 45,
             "chef": "Nina Métayer",
             "ingredients": [
@@ -104,6 +158,5 @@
                     "description": "Spread the caramel cream over the bottom layer, cover with the top layer (wet side down).Immediately spread ganache over top and sides of cake."
                 }
             ]
-}
-        
-]        
+        }
+    ]       

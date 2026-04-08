@@ -1,6 +1,6 @@
 ################################
 # API Manager
-autodiscoveryId: "000000"
+autodiscoveryId: "20837093"
 
 # Listener
 https:
@@ -16,4 +16,7 @@ schedulers:
     state: "stopped"
     cron: "* * * * *"
     timezone: "Europe/Paris"  
-  
+ 
+spoonacular:
+  host: "api.spoonacular.com"  
+  port: "443"  

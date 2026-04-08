@@ -10,7 +10,7 @@ fun getDiets(item) = [
     ("Vegan") if (item.vegan == true),
     ("Gluten Free") if (item.glutenFree == true),
     ("Dairy Free") if (item.dairyFree == true),
-] filter ($ != null)
+] filter ($ != null) joinBy ", "
 
 var transcoTable = [
     { ingredient: "chocolate", diet: "vegan", chef: "Patrick Roger" },
@@ -20,7 +20,7 @@ var transcoTable = [
     { ingredient: "vanilla", diet: "gluten free", chef: "Maxime Frédéric" },
     { ingredient: "praline", diet: "lacto ovo vegetarian", chef: "Philippe Conticini" },
     { ingredient: "coffee", diet: "vegan", chef: "Pierre Hermé" },
-    { ingredient: "strawberry", diet: "paleolithic", chef: "Yann Couvreur" },
+    { ingredient: "strawberries", diet: "lacto ovo vegetarian", chef: "Yann Couvreur" },
     { ingredient: "caramel", diet: "gluten free", chef: "Nicolas Paciello" },
     { ingredient: "pistachio", diet: "ketogenic", chef: "Amaury Guichon" },
     { ingredient: "honey", diet: "paleolithic", chef: "François Perret" },
@@ -34,25 +34,24 @@ var transcoTable = [
 //     default "Paoliscake"
 
 fun getChef(ingredientsList, dietsList) = do {
-    var currentDiet = dietsList[0] default ""
-    var match = transcoTable filter (entry) -> 
-        (entry.diet == currentDiet) and 
-        (ingredientsList.name some ($ == entry.ingredient))
+//    var currentDiet = dietsList[0] default ""
+//    var match = transcoTable filter (table) -> (table.diet == currentDiet) and (ingredientsList.name some ($ == table.ingredient))
+    var match = transcoTable filter (table) -> (dietsList contains table.diet ) and (ingredientsList.name some ($ == table.ingredient))
     ---
     match[0].chef default "Paoliscake"
 } 
 ---
 flatten(vars.desserts map (initial) -> 
     initial.details.results map (item) -> {
-        "id_product": item.id,
-        "name": initial.name, // On récupère le nom de la recherche parente
+        "id_spoonacular": item.id,
+        "name": initial.name, //  nom de la recherche parente
         "title": item.title,
         "image": item.image,
         "servings": item.servings,
         "health_score": item.healthScore,
         "likes": item.aggregateLikes,
-        "cost": calculatePrice(item.pricePerServing, item.servings), // Conversion centimes -> euros si besoin
-        "price": calculatePrice(item.pricePerServing, item.servings) * 3, // Exemple de calcul de prix
+        "cost": calculatePrice(item.pricePerServing, item.servings),
+        "price": calculatePrice(item.pricePerServing, item.servings) * 3, 
         "diet": getDiets(item),
         "waiting_time": item.readyInMinutes,
         // "chef": getChef(item.extendedIngredients[0].name, item.diets[0]),

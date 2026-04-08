@@ -55,7 +55,7 @@
 		<dependency>
 			<groupId>29ed4528-e3f3-4e00-a045-77cbb577676c</groupId>
 			<artifactId>spoonacular-system-api</artifactId>
-			<version>1.0.2</version>
+			<version>1.0.3</version>
 			<classifier>raml</classifier>
 			<type>zip</type>
 		</dependency>

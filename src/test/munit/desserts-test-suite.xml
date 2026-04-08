@@ -15,9 +15,7 @@
 					<munit-tools:with-attribute whereValue="Request to spoonacular" attributeName="doc:name" />
 					<munit-tools:with-attribute whereValue="75a59d3e-9bee-4f81-b437-6cfd8f89d2fc" attributeName="doc:id" />
 				</munit-tools:with-attributes>
-				<munit-tools:then-return >
-					<munit-tools:payload value='#[readUrl("classpath://data/payload.json", "application/json")]' />
-				</munit-tools:then-return>
+				<munit-tools:then-call flow="spoonacular-request-mock" />
 			</munit-tools:mock-when>
 			<munit-tools:spy doc:name="Spy" doc:id="3b411674-cb22-45e5-9aa9-27b835009cdc" processor="ee:transform">
 				<munit-tools:with-attributes >
@@ -38,11 +36,11 @@
 			</munit-tools:spy>
 		</munit:behavior>
 		<munit:execution >
-			<set-variable value='#[["Caramel Peanut"]]' doc:name="[name]" doc:id="6108573d-5ef9-4883-ba17-cf082d11ecec" variableName="name" />
+			<set-variable value='#[["Strawberry Lime","Caramel Peanut"]]' doc:name="[name]" doc:id="6108573d-5ef9-4883-ba17-cf082d11ecec" variableName="name" />
 			<flow-ref doc:name="Flow-ref to sub-desserts-get" doc:id="b4c63dce-af53-47e5-9fcb-4f117f5960e5" name="sub-desserts-get"/>
 		</munit:execution>
 		<munit:validation >
-			<munit-tools:verify-call doc:name="Verify call" doc:id="3568eab3-e68f-4087-8bb7-772928f83ac1" processor="logger" times="1">
+			<munit-tools:verify-call doc:name="Verify call to End Retrieve Desserts" doc:id="3568eab3-e68f-4087-8bb7-772928f83ac1" processor="logger" times="1">
 				<munit-tools:with-attributes >
 					<munit-tools:with-attribute whereValue="End Retrieve Desserts" attributeName="doc:name" />
 					<munit-tools:with-attribute whereValue="a83c07a7-1f2e-4108-9789-67d12a39b142" attributeName="doc:id" />
@@ -50,6 +48,16 @@
 			</munit-tools:verify-call>
 		</munit:validation>
 	</munit:test>
+	<flow name="spoonacular-request-mock" doc:id="eee2f254-0338-42bf-9696-290b17086757" >
+		<choice doc:name="Choice" doc:id="881ebb0a-bc01-42bb-95e8-7dfbbe167e8e" >
+			<when expression="#[vars.counter==1]">
+				<set-payload value='#[readUrl("classpath://data/strawberryLime.json", "application/json")]' doc:name="Strawberry Lime" doc:id="6a4c1c5b-8e44-48f2-967d-b6ec8a409d90" />
+			</when>
+			<when expression="#[vars.counter==2]">
+				<set-payload value='#[readUrl("classpath://data/CaramelPeanut.json", "application/json")]' doc:name="Caramel Peanut" doc:id="40848d78-0429-4381-b50e-a301872ece89" />
+			</when>
+		</choice>
+	</flow>
 	<munit:test name="fail-test-sub-desserts-get" doc:id="70e752e1-3fb5-4e7d-b358-9d7b55e29736" description="Test" expectedErrorType="ANY">
 		<munit:behavior >
 			<munit-tools:mock-when doc:name="Mock when call to spoonacular" doc:id="3b3acba8-15a7-4022-83fa-de9805782bc6" processor="http:request" >

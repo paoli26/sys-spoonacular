@@ -3,7 +3,7 @@
     <http:listener-config name="sys-spoonacular-api-httpListenerConfig" basePath="${application.base-path}">
         <http:listener-connection host="0.0.0.0" port="${https.port}" />
     </http:listener-config>
-    <apikit:config name="sys-spoonacular-api-config" api="resource::29ed4528-e3f3-4e00-a045-77cbb577676c:spoonacular-system-api:1.0.2:raml:zip:spoonacular-system-api-.raml" outboundHeadersMapName="outboundHeaders" httpStatusVarName="httpStatus" />
+    <apikit:config name="sys-spoonacular-api-config" api="resource::29ed4528-e3f3-4e00-a045-77cbb577676c:spoonacular-system-api:1.0.3:raml:zip:spoonacular-system-api-.raml" outboundHeadersMapName="outboundHeaders" httpStatusVarName="httpStatus" />
     <configuration-properties doc:name="Configuration properties" doc:id="b7000260-0993-4155-a074-7b88ceb05a27" file="properties/${mule.env}-properties.yaml" />
     <secure-properties:config name="Secure_Properties_Config" doc:name="Secure Properties Config" doc:id="3d430385-90af-4222-9472-2954ca7e96d7" file="properties/secure/${mule.env}-properties.yaml" key="${mule.encryptionKey}" />
     <configuration-properties doc:name="Configuration properties" doc:id="8635019a-7b25-40c1-9308-8fe249d82481" file="properties/common-properties.yaml" />
@@ -16,7 +16,7 @@
         <set-variable value="#[error.errorType.identifier match {&#xA;  case &quot;BAD_REQUEST&quot;            -&gt; 400&#xA;  case &quot;UNAUTHORIZED&quot;           -&gt; 401&#xA;  case &quot;FORBIDDEN&quot;              -&gt; 403&#xA;  case &quot;NOT_FOUND&quot;              -&gt; 404&#xA;  case &quot;METHOD_NOT_ALLOWED&quot;     -&gt; 405&#xA;  case &quot;NOT_ACCEPTABLE&quot;         -&gt; 406&#xA;  case &quot;CONFLICT&quot;                -&gt; 409&#xA;  case &quot;UNSUPPORTED_MEDIA_TYPE&quot; -&gt; 415&#xA;  case &quot;NOT_IMPLEMENTED&quot;        -&gt; 501&#xA;  else                          -&gt; error.errorMessage.attributes.statusCode default vars.httpStatus default 500&#xA;}]" doc:name="[httpStatus]" doc:id="6bac1d18-bda6-4246-8b36-f49b04cfeeb2" variableName="httpStatus" />
         <ee:transform doc:name="Standard Error" doc:id="6e85025e-5b9b-4f71-a7fc-f82d1bd14b81">
             <ee:message>
-				<ee:set-payload resource="modules/StandardError.dwl" />
+                <ee:set-payload resource="modules/StandardError.dwl" />
             </ee:message>
         </ee:transform>
         <logger level="INFO" doc:name="Error" doc:id="84d57b7d-bf66-438e-8c4a-903fae578735" message="#[{&#xA; step: &quot;Global error handler&quot;,&#xA; data: {&#xA;  business: {},&#xA;  technical: payload&#xA;   }&#xA;}]" />

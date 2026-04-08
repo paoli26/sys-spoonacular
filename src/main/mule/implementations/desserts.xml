@@ -35,7 +35,7 @@ output application/java
 				<ee:set-payload resource="modules/DessertDataModel.dwl" />
 			</ee:message>
 		</ee:transform>
-		<logger level="DEBUG" doc:name="DEBUG- End Retrieve Desserts" doc:id="98cdc78f-3459-438e-a61f-07ad853f2b30" message='#[%dw 2.0&#10;output application/json indent = false&#10;---&#10;{&#10; step: "End Retrieve Desserts",&#10; data: {&#10;  business: {&#10;  	 "name": vars.name,&#10;  	"nb dessert": sizeOf(vars.desserts),&#10;  },&#10;  technical:{&#10;   results: payload,&#10;  }&#10; }&#10;}]' category="${app.name}" />
-		<logger level="INFO" doc:name="End Retrieve Desserts" doc:id="a83c07a7-1f2e-4108-9789-67d12a39b142" message='#[%dw 2.0&#10;output application/json&#10;---&#10;{&#10; step: "End Retrieve Desserts",&#10; data: {&#10;  business: {&#10;  	 "name": vars.name,&#10;  	"nb dessert": sizeOf(vars.desserts),&#10;  },&#10;  technical:{&#10;//   results: payload,&#10;  }&#10; }&#10;}]' category="${app.name}" />
+		<logger level="INFO" doc:name="DEBUG- End Retrieve Desserts" doc:id="98cdc78f-3459-438e-a61f-07ad853f2b30" message='#[%dw 2.0&#10;output application/json indent = false&#10;---&#10;{&#10; step: "End Retrieve Desserts",&#10; data: {&#10;  business: {&#10;  	 "name": vars.name,&#10;  	"nb dessert": sizeOf(vars.desserts),&#10;  },&#10;  technical:{&#10;   results: payload,&#10;  }&#10; }&#10;}]' category="${app.name}" />
+		<logger level="INFO" doc:name="End Retrieve Desserts" doc:id="a83c07a7-1f2e-4108-9789-67d12a39b142" message='#[%dw 2.0&#10;output application/json&#10;---&#10;{&#10; step: "End Retrieve Desserts",&#10; data: {&#10;  business: {&#10;  	 "name": vars.name,&#10;  	"nb dessert": sizeOf(vars.desserts),&#10;  },&#10;  technical:{&#10;   title: payload.title&#10;  }&#10; }&#10;}]' category="${app.name}" />
 	</sub-flow>
 </mule>

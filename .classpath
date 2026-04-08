@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <classpath>
-	<classpathentry kind="con" path="org.mule.tooling.API_SPEC_LIB/29ed4528-e3f3-4e00-a045-77cbb577676c/spoonacular-system-api/1.0.2"/>
+	<classpathentry kind="con" path="org.mule.tooling.API_SPEC_LIB/29ed4528-e3f3-4e00-a045-77cbb577676c/spoonacular-system-api/1.0.3"/>
 	<classpathentry kind="con" path="MULE_LIB/org.mule.connectors/mule-sockets-connector/1.2.7"/>
 	<classpathentry kind="con" path="org.mule.tooling.API_SPEC_LIB/29ed4528-e3f3-4e00-a045-77cbb577676c/paradiso-library/1.0.0"/>
 	<classpathentry kind="con" path="MULE_LIB/com.mulesoft.munit/munit-tools/3.4.0"/>

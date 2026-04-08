@@ -34,7 +34,7 @@
     </flow>
     <!-- [STUDIO:"METHOD:\ENDPOINT(URI):sys-spoonacular-api-config"]<flow name="METHOD:\ENDPOINT(URI):sys-spoonacular-api-config" doc:id="22e97f50-028e-4c91-a4b4-b35b6d078f47" /> [STUDIO] -->
     <flow name="get:\recipes:sys-spoonacular-api-config">
-		<set-variable value="#[attributes.queryParams.*name]" doc:name="[name]" doc:id="5457d9a3-e405-4bc1-a407-4cd553f5aaa4" variableName="name" />
-		<flow-ref doc:name="sub-desserts-get" doc:id="3edad9f6-cba6-4a59-aa97-679766ee77c2" name="sub-desserts-get" />
+        <set-variable value="#[attributes.queryParams.*name]" doc:name="[name]" doc:id="5457d9a3-e405-4bc1-a407-4cd553f5aaa4" variableName="name" />
+        <flow-ref doc:name="sub-desserts-get" doc:id="3edad9f6-cba6-4a59-aa97-679766ee77c2" name="sub-desserts-get" />
     </flow>
 </mule>
